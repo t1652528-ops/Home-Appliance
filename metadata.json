@@ -1,0 +1,6 @@
+{
+  "name": "Dubai CoolCare — AC & Fridge Repair Dubai",
+  "description": "Same-day AC and refrigerator repair across Dubai with 45-minute dispatch, upfront AED inspection pricing, 90-day warranty, and instant 2-tap WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

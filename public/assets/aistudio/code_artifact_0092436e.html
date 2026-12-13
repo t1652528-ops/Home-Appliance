@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دبئی اے سی اور فرج ٹیکنیشن ویب سائٹ کا مکمل بلیو پرنٹ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Utilitarian · Technical Blueprint · Answer-first compact hero · Competitor table -> Friction SVG -> 6-Section Plan -> WhatsApp SVG -> AI Studio Prompt -> Sources · Noto Sans Arabic + Plus Jakarta Sans + JetBrains Mono · Crisp White #FFFFFF + Cool Teal #0D9488 / #0F766E · 0px radius · 2-tap WhatsApp metric · Full-bleed prompt band · Horizontal bar SVG + Layout wireframe SVG */
+
+:root {
+  --paper: #FFFFFF;
+  --surface: #F4F6F8;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #0D9488;
+  --accent-text: #0F766E;
+  --accent-2: #0284C7;
+  --accent-2-text: #0369A1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  padding: 68px clamp(24px, 10.4vw, 112px) 92px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.mono {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.col-12 { grid-column: 1 / -1; }
+.col-8 { grid-column: span 8; }
+.col-4 { grid-column: span 4; }
+.col-6 { grid-column: span 6; }
+
+@media (max-width: 900px) {
+  .col-8, .col-4, .col-6 {
+    grid-column: 1 / -1;
+  }
+}
+
+.measure {
+  max-width: 68ch;
+}
+
+/* Hero */
+.hero {
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--hair);
+}
+
+h1 {
+  font-size: clamp(36px, 4.2vw, 52px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+  margin-bottom: 18px;
+}
+
+.deck {
+  font-size: 18px;
+  color: var(--ink2);
+  max-width: 64ch;
+  line-height: 1.7;
+}
+
+.hero-metric {
+  border-right: 3px solid var(--accent);
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-text);
+  direction: ltr;
+  text-align: right;
+}
+
+.hero-label {
+  font-size: 14px;
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+/* Sections */
+.sec {
+  margin-top: 68px;
+}
+
+h2 {
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+p {
+  color: var(--ink2);
+  margin-bottom: 16px;
+}
+
+/* Verdict Strip */
+.verdict-strip {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hair);
+}
+
+.stat-item {
+  padding-top: 12px;
+  border-top: 2px solid var(--ink);
+}
+
+.stat-val {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.stat-desc {
+  font-size: 14px;
+  color: var(--ink2);
+  margin-top: 4px;
+}
+
+/* Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 15px;
+}
+
+th {
+  font-weight: 700;
+  color: var(--ink);
+  padding: 14px 12px;
+  border-bottom: 2px solid var(--ink);
+  vertical-align: bottom;
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  vertical-align: top;
+}
+
+.num-cell {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--ink);
+  direction: ltr;
+  text-align: right;
+}
+
+.highlight-row td {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent);
+}
+
+/* Figures & Charts */
+figure {
+  margin: 36px 0;
+  padding: 24px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.fig-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+figcaption {
+  font-size: 13px;
+  color: var(--mute);
+  margin-top: 12px;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Open Lists */
+.step-list {
+  list-style: none;
+  counter-reset: step;
+  border-top: 1px solid var(--hair);
+}
+
+.step-list li {
+  counter-increment: step;
+  position: relative;
+  padding: 20px 44px 20px 0;
+  border-bottom: 1px solid var(--hair);
+}
+
+.step-list li::before {
+  content: counter(step);
+  position: absolute;
+  right: 0;
+  top: 20px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent-text);
+}
+
+.copy-snippet {
+  margin-top: 10px;
+  padding-right: 14px;
+  border-right: 2px solid var(--accent);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  direction: ltr;
+  text-align: left;
+}
+
+/* Full-Bleed Band for AI Studio Prompt */
+.full-bleed {
+  margin-top: 68px;
+  margin-inline: calc(clamp(24px, 10.4vw, 112px) * -1);
+  padding: 56px clamp(24px, 10.4vw, 112px);
+  background: var(--ink);
+  color: #FFFFFF;
+}
+
+.full-bleed h2 {
+  color: #FFFFFF;
+}
+
+.full-bleed p {
+  color: #E2E8F0;
+}
+
+.prompt-pre {
+  margin-top: 20px;
+  padding: 24px 0;
+  border-top: 1px solid #334155;
+  border-bottom: 1px solid #334155;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #F8FAFC;
+  white-space: pre-wrap;
+  direction: ltr;
+  text-align: left;
+}
+
+/* Pull Quote */
+.pull-quote {
+  margin: 56px 0;
+  padding: 24px 28px 24px 0;
+  border-right: 4px solid var(--accent);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  max-width: 48ch;
+}
+
+/* Links & Sources */
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+.sources-list {
+  padding-right: 20px;
+  color: var(--ink2);
+  font-size: 14px;
+}
+
+.sources-list li {
+  margin-bottom: 8px;
+}
+</style>
+</head>
+<body>
+
+<header class="hero grid">
+  <div class="col-8">
+    <h1>دبئی میں اے سی اور فرج ٹیکنیشن ویب سائٹ کا مکمل بلیو پرنٹ</h1>
+    <p class="deck">دبئی کے موجودہ حریفوں کی ویب سائٹس پر سست رابطہ فارمز، غیر واضح قیمتیں اور ٹوٹے ہوئے ٹمپلیٹس گاہکوں کو روک دیتے ہیں۔ گوگل اے آئی اسٹوڈیو کے ذریعے بنائی جانے والی یہ ویب سائٹ 2 کلکس میں براہِ راست واٹس ایپ بکنگ اور 45 منٹ میں سروس کی ضمانت پر مرکوز ہے۔</p>
+  </div>
+  <div class="col-4 hero-metric">
+    <div class="hero-num">2 Taps</div>
+    <div class="hero-label">واٹس ایپ پر فوری بکنگ کا ہدف (حریفوں کے 6 سے 7 مراحل کے مقابلے میں)</div>
+  </div>
+</header>
+
+<section class="verdict-strip grid">
+  <div class="col-4 stat-item">
+    <div class="stat-val">45 Min</div>
+    <div class="stat-desc">دبئی کے اہم علاقوں میں ایمرجنسی آمد کا واضح وعدہ، جو ہیرو سیکشن میں اعتماد قائم کرتا ہے</div>
+  </div>
+  <div class="col-4 stat-item">
+    <div class="stat-val">4 Zones</div>
+    <div class="stat-desc">پوری ویب سائٹ پر واٹس ایپ بٹن کی چار اسٹریٹجک جگہیں تاکہ صارف کسی بھی اسکرین سے فوراً رابطہ کرے</div>
+  </div>
+  <div class="col-4 stat-item">
+    <div class="stat-val">AED Pricing</div>
+    <div class="stat-desc">معائنے اور بنیادی سروس کی ابتدائی قیمتیں دکھا کر فون پر غیر ضروری بحث کا خاتمہ</div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid">
+    <div class="col-4">
+      <h2>دبئی کے حریف گاہک کیوں کھو رہے ہیں؟</h2>
+    </div>
+    <div class="col-8 measure">
+      <p>دبئی میں اے سی یا فرج خراب ہونا ایک فوری ایمرجنسی ہوتی ہے، خاص طور پر گرمیوں میں جب درجہ حرارت 45 ڈگری سے تجاوز کر جاتا ہے۔ ہم نے دبئی کی تین فعال ٹیکنیشن ویب سائٹس کا جائزہ لیا تو معلوم ہوا کہ ان میں سے زیادہ تر پرانے ورڈپریس ٹمپلیٹس پر بنی ہیں، جن میں جعلی اعدادوشمار، یاہو/جی میل ای میل پتے، اور لمبے رابطہ فارمز موجود ہیں۔</p>
+      <p>مثال کے طور پر <a href="https://actechniciandubai.ae/" target="_blank" rel="noopener noreferrer">شاہد پرویز ٹیکنیکل سروسز</a> کی سائٹ پر 2021 کا کاپی رائٹ، نامکمل امیج ٹیگز اور علاقوں کی بے ترتیب فہرست ہے۔ اسی طرح <a href="https://brandsappliancesrepair.com/" target="_blank" rel="noopener noreferrer">برانڈز اپلائنسز ریپیئر</a> نے "6561K+ مطمئن گاہک" جیسے غیر حقیقی دعوے اور 5 خانوں کا سست فارم لگا رکھا ہے، جبکہ <a href="https://homefixituae.com/ac-maintenance-dubai/" target="_blank" rel="noopener noreferrer">ہوم فکس اٹ یو اے ای</a> کی سائٹ پر کی ورڈز کی بھرمار اور کسی دوسری کمپنی (Saith Technical Services) کے نام کے بقایا جات نظر آتے ہیں۔</p>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>ویب سائٹ / ماڈل</th>
+          <th>بکنگ کا طریقہ</th>
+          <th>قیمتوں کی شفافیت</th>
+          <th>اعتماد کے مسائل</th>
+          <th>ہماری برتری</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="https://actechniciandubai.ae/" target="_blank" rel="noopener noreferrer">AC Technician Dubai</a></td>
+          <td class="num-cell">Call / Generic Chat</td>
+          <td>کوئی قیمت درج نہیں</td>
+          <td>پرانا 2021 فوٹر، یاہو ای میل، ہجے کی غلطیاں</td>
+          <td>جدید موبائل ڈیزائن اور پروفیشنل برانڈنگ</td>
+        </tr>
+        <tr>
+          <td><a href="https://brandsappliancesrepair.com/" target="_blank" rel="noopener noreferrer">Brands Appliances Repair</a></td>
+          <td class="num-cell">5-Field Form</td>
+          <td>صرف "Request a Quote"</td>
+          <td>غیر حقیقی 6561K+ گاہک اور ٹوٹا ہوا ٹیکسٹ</td>
+          <td>سادہ 2 کلک واٹس ایپ اور حقیقی مقامی ثبوت</td>
+        </tr>
+        <tr>
+          <td><a href="https://homefixituae.com/ac-maintenance-dubai/" target="_blank" rel="noopener noreferrer">HomeFixitUAE</a></td>
+          <td class="num-cell">Form + Buried WA</td>
+          <td>مبہم ("minimal cost")</td>
+          <td>دوسری کمپنی کا نام اور غیر ضروری کی ورڈز</td>
+          <td>واضح AED رینج اور ہر سروس کارڈ پر واٹس ایپ</td>
+        </tr>
+        <tr class="highlight-row">
+          <td>ہماری نئی ویب سائٹ (AI Studio)</td>
+          <td class="num-cell">2-Tap Pre-filled WA</td>
+          <td>واضح ابتدائی AED فیس</td>
+          <td>حقیقی وارنٹی، علاقہ وار آمد کا وقت</td>
+          <td>فوری کنورژن اور زیرو فرکشن</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure>
+    <div class="fig-title">ہمارا 2-کلک واٹس ایپ فلو حریفوں کے 6 مرحلوں والے فارم سے 3 گنا تیز ہے</div>
+    <svg viewBox="0 0 680 340" width="100%" role="img" aria-label="بکنگ کے مراحل کا موازنہ">
+      <line x1="210" y1="30" x2="210" y2="270" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="340" y1="30" x2="340" y2="270" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="470" y1="30" x2="470" y2="270" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="600" y1="30" x2="600" y2="270" stroke="#CBD5E1" stroke-width="1"/>
+
+      <text x="210" y="292" fill="#475569" font-size="13" text-anchor="middle">0</text>
+      <text x="340" y="292" fill="#475569" font-size="13" text-anchor="middle">2 Steps</text>
+      <text x="470" y="292" fill="#475569" font-size="13" text-anchor="middle">4 Steps</text>
+      <text x="600" y="292" fill="#475569" font-size="13" text-anchor="middle">6 Steps</text>
+
+      <text x="195" y="72" fill="#0F172A" font-size="14" font-weight="600" text-anchor="end">Brands Appliances (Form)</text>
+      <rect x="210" y="52" width="390" height="28" fill="#94A3B8"/>
+      <text x="610" y="71" fill="#334155" font-size="14" font-weight="600">6 Steps</text>
+
+      <text x="195" y="132" fill="#0F172A" font-size="14" font-weight="600" text-anchor="end">HomeFixitUAE (Menu + Form)</text>
+      <rect x="210" y="112" width="325" height="28" fill="#94A3B8"/>
+      <text x="545" y="131" fill="#334155" font-size="14" font-weight="600">5 Steps</text>
+
+      <text x="195" y="192" fill="#0F172A" font-size="14" font-weight="600" text-anchor="end">AC Technician Dubai (Phone)</text>
+      <rect x="210" y="172" width="260" height="28" fill="#94A3B8"/>
+      <text x="480" y="191" fill="#334155" font-size="14" font-weight="600">4 Steps</text>
+
+      <text x="195" y="252" fill="#0F766E" font-size="14" font-weight="700" text-anchor="end">Our New Site (WhatsApp)</text>
+      <rect x="210" y="232" width="130" height="28" fill="#0D9488"/>
+      <text x="350" y="251" fill="#0F766E" font-size="14" font-weight="700">2 Taps</text>
+    </svg>
+    <figcaption>بکنگ مکمل کرنے کے لیے درکار کم از کم کلکس اور فارم فیلڈز کی تعداد (موجودہ حریف ویب سائٹس کے براہِ راست مشاہدے کی بنیاد پر)</figcaption>
+  </figure>
+</section>
+
+<section class="sec">
+  <div class="grid">
+    <div class="col-4">
+      <h2>ویب سائٹ کا 6 سیکشن والا کنورژن اسٹرکچر</h2>
+    </div>
+    <div class="col-8 measure">
+      <p>دبئی کا صارف زیادہ تر موبائل فون پر سرچ کرتا ہے اور اسے 10 سیکنڈ کے اندر تین سوالوں کے جواب چاہئیں: کیا آپ میرے علاقے میں آتے ہیں؟ کتنی دیر میں آئیں گے؟ اور کیا آپ کا ٹیکنیشن قابلِ اعتماد ہے؟ نیچے دیا گیا اسٹرکچر انگریزی ویب کاپی کے ساتھ ترتیب دیا گیا ہے تاکہ آپ اسے براہِ راست گوگل اے آئی اسٹوڈیو میں استعمال کر سکیں۔</p>
+    </div>
+  </div>
+
+  <ol class="step-list col-12">
+    <li>
+      <h3>ہیرو سیکشن اور فوری واٹس ایپ کال ٹو ایکشن (Above the Fold)</h3>
+      <p>سب سے اوپر واضح مسئلے کا حل، 45 منٹ میں آمد کا وعدہ، اور سبز واٹس ایپ بٹن ہونا چاہیے۔ لمبے تعارف کی جگہ سیدھا ایکشن پر زور دیں۔</p>
+      <div class="copy-snippet">Headline: Same-Day AC &amp; Fridge Repair in Dubai — At Your Door in 45 Mins<br>Subtext: Certified HVAC &amp; refrigeration technicians across Marina, Downtown, JVC &amp; Deira. Upfront inspection fee, 90-day warranty, no hidden charges.<br>Primary CTA: WhatsApp Now for Instant Quote | Secondary CTA: Call +971 50 XXX XXXX</div>
+    </li>
+    <li>
+      <h3>ٹرسٹ بار اور سروس گارنٹی (Trust Strip)</h3>
+      <p>ہیرو سیکشن کے فوراً نیچے 4 مختصر حقائق دکھائیں جو حریفوں کے جعلی نمبروں کے برعکس حقیقی اعتماد پیدا کریں۔</p>
+      <div class="copy-snippet">45-Min Emergency Dispatch • 90-Day Parts &amp; Labor Warranty • Genuine OEM Spare Parts • Pay After Cooling Check (Cash / Card / Tabby)</div>
+    </li>
+    <li>
+      <h3>اے سی اور فرج کی مخصوص سروسز اور ابتدائی قیمتیں (Services &amp; Pricing)</h3>
+      <p>سروسز کو دو واضح حصوں (AC Services اور Fridge/Freezer Services) میں تقسیم کریں۔ ہر سروس کے ساتھ اس کی ابتدائی معائنہ یا سروس فیس (AED میں) اور ایک علیحدہ واٹس ایپ بٹن شامل کریں۔</p>
+      <div class="copy-snippet">AC Repair &amp; Gas Refill (From AED 120 inspection — waived on repair) • AC Deep Duct &amp; Coil Cleaning • Fridge Compressor &amp; Thermostat Repair • Wine Cooler &amp; Built-in Sub-Zero/Siemens/LG Servicing</div>
+    </li>
+    <li>
+      <h3>دبئی کے علاقوں کی کوریج (Service Areas by Zone)</h3>
+      <p>حریفوں کی طرح تمام علاقوں کو ایک بے ترتیب پیراگراف میں لکھنے کے بجائے 4 زونز (New Dubai، Central Dubai، Villa Communities، Old Dubai) میں تقسیم کریں اور آمد کا متوقع وقت لکھیں۔</p>
+      <div class="copy-snippet">Marina, JBR &amp; Palm (30 mins) • Downtown &amp; Business Bay (35 mins) • JVC, Springs &amp; Arabian Ranches (45 mins) • Deira, Bur Dubai &amp; Karama (40 mins)</div>
+    </li>
+    <li>
+      <h3>حقیقی کام کی تصاویر اور گاہکوں کے ریویوز (Proof &amp; Brands)</h3>
+      <p>جن برانڈز (LG, Samsung, Bosch, Siemens, O General, Daikin, Carrier, Gree) کی آپ مرمت کرتے ہیں ان کے لوگو اور گوگل ریویوز کے اسکرین شاٹس یا مختصر اقتباسات شامل کریں۔</p>
+      <div class="copy-snippet">"My LG inverter fridge stopped cooling at 11 PM in JVC. Technician arrived in 40 mins and replaced the relay on the spot." — Tariq M., JVC</div>
+    </li>
+    <li>
+      <h3>مختصر سوالات (FAQ) اور کلین فوٹر</h3>
+      <p>صرف 4 عملی سوالات رکھیں: معائنہ فیس کیا ہے؟ کیا رات کو ایمرجنسی سروس ملتی ہے؟ کن برانڈز کے پرزے دستیاب ہیں؟ وارنٹی کتنی ہے؟</p>
+    </li>
+  </ol>
+</section>
+
+<div class="pull-quote">
+  "دبئی کے صارف کو 5 خانوں والا فارم نہیں چاہیے؛ وہ صرف اپنے اے سی یا فرج کی تصویر کھینچ کر واٹس ایپ پر بھیجنا چاہتا ہے۔"
+</div>
+
+<section class="sec">
+  <div class="grid">
+    <div class="col-4">
+      <h2>واٹس ایپ بٹن کی 4 اسٹریٹجک جگہیں</h2>
+    </div>
+    <div class="col-8 measure">
+      <p>صرف ایک واٹس ایپ بٹن کافی نہیں ہوتا۔ زیادہ کنورژن کے لیے صارف کو اس کی ضرورت کے عین مطابق پہلے سے لکھا ہوا پیغام (Pre-filled Message) ملنا چاہیے تاکہ اسے ٹائپ نہ کرنا پڑے اور آپ کو پہلے ہی پیغام میں معلوم ہو جائے کہ مسئلہ اے سی کا ہے یا فرج کا۔</p>
+    </div>
+  </div>
+
+  <figure>
+    <div class="fig-title">موبائل اور ڈیسک ٹاپ اسکرین پر واٹس ایپ بٹن کی چار مؤثر پوزیشنز</div>
+    <svg viewBox="0 0 680 390" width="100%" role="img" aria-label="ویب سائٹ پر واٹس ایپ بٹن کی چار جگہوں کا خاکہ">
+      <rect x="40" y="20" width="600" height="350" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <!-- Header -->
+      <rect x="40" y="20" width="600" height="44" fill="#0F172A"/>
+      <text x="64" y="47" fill="#FFFFFF" font-size="13" font-weight="600">Dubai CoolCare</text>
+      <rect x="500" y="29" width="124" height="26" fill="#0D9488"/>
+      <text x="562" y="46" fill="#FFFFFF" font-size="12" font-weight="600" text-anchor="middle">1. Header WA CTA</text>
+
+      <!-- Hero Zone -->
+      <rect x="64" y="84" width="330" height="18" fill="#CBD5E1"/>
+      <rect x="64" y="110" width="240" height="14" fill="#E2E8F0"/>
+      <rect x="64" y="140" width="210" height="36" fill="#0D9488"/>
+      <text x="169" y="163" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">2. Hero Primary WhatsApp</text>
+
+      <!-- Service Cards Zone -->
+      <rect x="64" y="200" width="175" height="110" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="151" y="226" fill="#0F172A" font-size="13" font-weight="700" text-anchor="middle">AC Repair Card</text>
+      <rect x="80" y="266" width="143" height="28" fill="#0F766E"/>
+      <text x="151" y="284" fill="#FFFFFF" font-size="12" text-anchor="middle">3a. Pre-filled AC WA</text>
+
+      <rect x="255" y="200" width="175" height="110" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="342" y="226" fill="#0F172A" font-size="13" font-weight="700" text-anchor="middle">Fridge Repair Card</text>
+      <rect x="271" y="266" width="143" height="28" fill="#0F766E"/>
+      <text x="342" y="284" fill="#FFFFFF" font-size="12" text-anchor="middle">3b. Pre-filled Fridge WA</text>
+
+      <rect x="446" y="200" width="175" height="110" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="533" y="226" fill="#0F172A" font-size="13" font-weight="700" text-anchor="middle">Emergency 24/7</text>
+      <rect x="462" y="266" width="143" height="28" fill="#0284C7"/>
+      <text x="533" y="284" fill="#FFFFFF" font-size="12" text-anchor="middle">Instant Call / WA</text>
+
+      <!-- Sticky Bottom Floating Button -->
+      <rect x="430" y="324" width="194" height="34" fill="#0D9488"/>
+      <text x="527" y="346" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">4. Sticky Floating WA</text>
+    </svg>
+    <figcaption>ہر بٹن کے لیے الگ wa.me لنک استعمال کریں تاکہ پہلے سے ٹائپ شدہ پیغام گاہک کی ضرورت واضح کر دے</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>بٹن کی جگہ</th>
+          <th>بٹن کا مقصد</th>
+          <th>پہلے سے لکھا ہوا واٹس ایپ لنک (Template)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ہیرو سیکشن (Hero CTA)</td>
+          <td>فوری ایمرجنسی بکنگ</td>
+          <td class="mono">https://wa.me/97150XXXXXXX?text=Hi%2C%20I%20need%20urgent%20AC%2FFridge%20repair%20in%20Dubai.</td>
+        </tr>
+        <tr>
+          <td>اے سی سروس کارڈ</td>
+          <td>اے سی کولنگ یا گیس کا مسئلہ</td>
+          <td class="mono">https://wa.me/97150XXXXXXX?text=Hi%2C%20my%20AC%20is%20not%20cooling.%20My%20area%20is%20%5BArea%5D.</td>
+        </tr>
+        <tr>
+          <td>فرج سروس کارڈ</td>
+          <td>فرج یا فریزر کی خرابی</td>
+          <td class="mono">https://wa.me/97150XXXXXXX?text=Hi%2C%20my%20fridge%20needs%20repair.%20Brand%3A%20%5BLG%2FSamsung%5D.</td>
+        </tr>
+        <tr>
+          <td>اسٹکی فلوٹنگ بٹن</td>
+          <td>موبائل پر ہر اسکرول پر دستیاب</td>
+          <td class="mono">https://wa.me/97150XXXXXXX?text=Hi%2C%20please%20share%20technician%20availability%20today.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="full-bleed">
+  <h2>گوگل اے آئی اسٹوڈیو کے لیے تیار پرامپٹ (Copy &amp; Paste)</h2>
+  <p class="measure">نیچے دیا گیا مکمل انگریزی پرامپٹ کاپی کر کے گوگل اے آئی اسٹوڈیو (Google AI Studio) میں پیسٹ کریں۔ یہ پرامپٹ آپ کو موبائل فرسٹ، تیز رفتار اور تمام واٹس ایپ لنکس کے ساتھ مکمل HTML/Tailwind کوڈ تیار کر کے دے گا۔</p>
+  <pre class="prompt-pre">Build a high-converting, single-page responsive website (HTML5 + Tailwind CSS, mobile-first) for a Dubai-based AC &amp; Refrigerator Repair Technician service named "[Your Business Name]".
+
+Design &amp; UX Rules:
+- Clean, modern aesthetic: crisp white (#FFFFFF) background, deep navy (#0F172A) typography, and vibrant WhatsApp emerald/teal (#0D9488) exclusively for primary CTAs.
+- Zero clutter: no fake inflated counters (no "6500K+ clients"), no generic stock-looking sliders, no multi-field slow contact forms above the fold.
+
+Required Sections in Order:
+1. Sticky Top Bar: Business logo/name on left, click-to-call phone (+971 50 XXX XXXX) + "WhatsApp Now" button on right.
+2. Hero Section: Headline "Same-Day AC &amp; Fridge Repair in Dubai — At Your Door in 45 Mins", subtext highlighting certified technicians, 90-day warranty, and upfront AED inspection fee. Primary button: "Book via WhatsApp" linking to https://wa.me/97150XXXXXXX?text=Hi%2C%20I%20need%20AC%20or%20Fridge%20repair%20in%20Dubai.
+3. 4-Column Trust Strip: 45-Min Dispatch | 90-Day Warranty | Genuine OEM Parts | Pay After Cooling Check.
+4. Two-Tab Service Grid (AC Services &amp; Fridge Services): Include starting AED inspection/service prices and a dedicated pre-filled WhatsApp link on every service card.
+5. Dubai Coverage Zones: Clean 4-zone grid (Marina/JBR/Palm, Downtown/Business Bay, JVC/Springs/Arabian Ranches, Deira/Bur Dubai) with estimated arrival times.
+6. Brands &amp; Local Reviews: Brands serviced (LG, Samsung, Bosch, Siemens, Daikin, O General, Carrier) + 3 realistic Dubai community reviews.
+7. 4-Item FAQ Accordion + Clean Footer with Trade License/Address placeholder.
+8. Sticky Floating WhatsApp Button in the bottom-right corner on both mobile and desktop.</pre>
+</section>
+
+<section class="sec">
+  <h2>Sources</h2>
+  <ol class="sources-list">
+    <li><a href="https://actechniciandubai.ae/" target="_blank" rel="noopener noreferrer">AC Technician &amp; Repairing Services Dubai (Shahid Pervaiz Technical Services LLC)</a> — حریف کے مینیو، رابطہ تفصیلات اور پیج اسٹرکچر کا جائزہ۔</li>
+    <li><a href="https://brandsappliancesrepair.com/" target="_blank" rel="noopener noreferrer">Brands Appliances Repair Dubai</a> — حریف کے فارم اسٹرکچر، اعدادوشمار اور سروس پیج کا تجزیہ۔</li>
+    <li><a href="https://homefixituae.com/ac-maintenance-dubai/" target="_blank" rel="noopener noreferrer">HomeFixitUAE — AC Maintenance in Dubai</a> — حریف کے واٹس ایپ بٹن، کی ورڈز اور قیمتوں کی شفافیت کا جائزہ۔</li>
+  </ol>
+</section>
+
+</body>
+</html>
